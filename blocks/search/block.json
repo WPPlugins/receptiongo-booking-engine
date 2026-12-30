@@ -1,0 +1,37 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "receptiongo/search",
+	"version": "1.0.0",
+	"title": "ReceptionGO search bar",
+	"category": "widgets",
+	"icon": "search",
+	"description": "Dates, guests and a Search button for your ReceptionGO booking.",
+	"keywords": [
+		"booking",
+		"hotel",
+		"receptiongo"
+	],
+	"textdomain": "receptiongo-booking-engine",
+	"attributes": {
+		"bookingUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"property": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"spacing": {
+			"margin": true
+		},
+		"align": [
+			"wide",
+			"full"
+		]
+	},
+	"editorScript": "receptiongo-booking-editor"
+}
